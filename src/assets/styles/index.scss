@@ -9,10 +9,15 @@ html {
 }
 
 body {
-    // font-family: $main-font-family;
+    font-family: 'Montserrat', sans-serif;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+
+    input, textarea, button {
+        font-family: 'Montserrat', sans-serif;
+    }
 }
+
 
 h1,
 h2 {
